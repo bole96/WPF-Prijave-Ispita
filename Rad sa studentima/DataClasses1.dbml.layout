@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="DataClasses1">
+  <DataContextMoniker Name="/DataClasses1DataContext" />
+  <nestedChildShapes>
+    <classShape Id="4e0c08c7-4abb-43d8-b707-08e11dc0661a" absoluteBounds="3.5, 1, 2, 2.3478011067708335">
+      <DataClassMoniker Name="/DataClasses1DataContext/Student" />
+      <nestedChildShapes>
+        <elementListCompartment Id="4cd6f894-8af1-448d-9ae9-e7de54257a90" absoluteBounds="3.515, 1.46, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="f3683ac1-ba07-4351-8cbf-7976193757c4" absoluteBounds="0.75, 1.5, 2, 1.1939925130208335">
+      <DataClassMoniker Name="/DataClasses1DataContext/Smer" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b8100ffc-5078-4680-a3ef-1f9a6b46838c" absoluteBounds="0.765, 1.96, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="04d5c15e-6cf0-4bf2-bb27-79dfd84aef1d" absoluteBounds="3.5, 5.375, 2, 1.3862939453125005">
+      <DataClassMoniker Name="/DataClasses1DataContext/Predmet" />
+      <nestedChildShapes>
+        <elementListCompartment Id="c207d836-5d66-4a1e-a3a3-0686e35a5ac4" absoluteBounds="3.515, 5.835, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="2166ca57-6b14-4c00-97f3-0634ca032c5d" absoluteBounds="6.25, 1.375, 2, 1.3862939453125003">
+      <DataClassMoniker Name="/DataClasses1DataContext/Prijava" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2f1dd313-0051-454c-b221-5ef9dbfb4aab" absoluteBounds="6.265, 1.835, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(2.75 : 2.09699625651042); (3.5 : 2.09699625651042)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses1DataContext/Smer/Smer_Student" />
+      <nodes>
+        <classShapeMoniker Id="f3683ac1-ba07-4351-8cbf-7976193757c4" />
+        <classShapeMoniker Id="4e0c08c7-4abb-43d8-b707-08e11dc0661a" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 6.06814697265625); (7.25 : 6.06814697265625); (7.25 : 2.7612939453125)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses1DataContext/Predmet/Predmet_Prijava" />
+      <nodes>
+        <classShapeMoniker Id="04d5c15e-6cf0-4bf2-bb27-79dfd84aef1d" />
+        <classShapeMoniker Id="2166ca57-6b14-4c00-97f3-0634ca032c5d" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 2.06814697265625); (6.25 : 2.06814697265625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses1DataContext/Student/Student_Prijava" />
+      <nodes>
+        <classShapeMoniker Id="4e0c08c7-4abb-43d8-b707-08e11dc0661a" />
+        <classShapeMoniker Id="2166ca57-6b14-4c00-97f3-0634ca032c5d" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>
